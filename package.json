@@ -1,5 +1,6 @@
 {
   "name": "agromagu-sensor",
+  "homepage": "https://PMacajol.github.io/LecturaSensorAgroMagu",
   "private": true,
   "version": "0.0.0",
   "type": "module",
